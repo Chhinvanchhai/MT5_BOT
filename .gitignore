@@ -28,3 +28,5 @@ env/
 # OS files
 .DS_Store
 Thumbs.db
+# Keep EA source under version control
+!mql5/*.mq5
